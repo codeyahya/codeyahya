@@ -8,8 +8,8 @@
 **Systems-minded developer building lightweight desktop apps, CLI tools, and web software.**
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=codeyahya&theme=dark&hide_border=true)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=codeyahya&layout=compact&theme=dark&hide_border=true)](https://github.com/codeyahya)
-
+<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=codeyahya&layout=compact&theme=dark&hide_border=true)](https://github.com/codeyahya)
+-->
 </div>
 
 ---
