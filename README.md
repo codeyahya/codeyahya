@@ -35,7 +35,7 @@
 | 1 | **ACE** | Modern, blazing-fast code editor built with Tauri v2, includes languages support, built-in terminal and codex agent. |  Tauri v2 · Rust · React · TypeScript | [Repo](https://github.com/codeyahya/ace) |
 | 2 | **RealShare** | Instant iOS -> Windows file sharing | Tauri v2 · Rust · React · TypeScript | [Repo](https://github.com/codeyahya/realshare) |
 | 3 | **RealMPX** | Lightweight desktop audio/video downloader wrapping `yt-dlp` and `ffmpeg` | Tauri v2 · Rust · React · TypeScript | [Repo](https://github.com/codeyahya/realmpx) |
-| 4 | **algo-interpreter** | Interpreteur pour pseudo-code Algorithmique + Framework de jeux 2d "A2D" | *[Add languages/stack]* | [Repo](https://github.com/codeyahya/algo-interpreter) |
+| 4 | **algo-interpreter** | Interpreteur pour pseudo-code Algorithmique + Framework de jeux 2d "A2D" | Rust | [Repo](https://github.com/codeyahya/algo-interpreter) |
 | 5 | **real-cli** | Cross-platform Rust CLI for local filesystem management | Rust · `clap` · `dialoguer` · `anyhow` · `console` | [Repo](https://github.com/codeyahya/real-cli) |
 
 ### Visual Highlights
